@@ -1,0 +1,170 @@
+[
+ {
+  "date": "2026-11-01",
+  "time": "13:33",
+  "kind": "clean",
+  "caption": "Veg kitchen walls, before cleaning",
+  "src": "photos/f01.jpg"
+ },
+ {
+  "date": "2026-11-01",
+  "time": "13:33",
+  "kind": "clean",
+  "caption": "Veg kitchen, after cleaning",
+  "src": "photos/f02.jpg"
+ },
+ {
+  "date": "2026-11-01",
+  "time": "16:16",
+  "kind": "clean",
+  "caption": "Veg kitchen oven back side, before and after",
+  "src": "photos/f03.jpg"
+ },
+ {
+  "date": "2026-11-06",
+  "time": "06:28",
+  "kind": "clean",
+  "caption": "2nd floor dishwasher 2, cleaned",
+  "src": "photos/f04.jpg"
+ },
+ {
+  "date": "2026-11-06",
+  "time": "06:28",
+  "kind": "clean",
+  "caption": "1st floor dishwasher 1, cleaned",
+  "src": "photos/f05.jpg"
+ },
+ {
+  "date": "2026-11-07",
+  "time": "06:57",
+  "kind": "clean",
+  "caption": "Veg kitchen, before cleaning",
+  "src": "photos/f06.jpg"
+ },
+ {
+  "date": "2026-11-07",
+  "time": "06:57",
+  "kind": "clean",
+  "caption": "Veg kitchen, after cleaning",
+  "src": "photos/f07.jpg"
+ },
+ {
+  "date": "2026-11-07",
+  "time": "06:57",
+  "kind": "clean",
+  "caption": "Loading area, before and after",
+  "src": "photos/f08.jpg"
+ },
+ {
+  "date": "2026-11-17",
+  "time": "00:51",
+  "kind": "training",
+  "caption": "Night shift training: colour coding",
+  "src": "photos/f09.jpg"
+ },
+ {
+  "date": "2026-11-17",
+  "time": "13:50",
+  "kind": "clean",
+  "caption": "Bakery cooler door, before cleaning",
+  "src": "photos/f10.jpg"
+ },
+ {
+  "date": "2026-11-17",
+  "time": "13:50",
+  "kind": "clean",
+  "caption": "Bakery cooler door, after cleaning",
+  "src": "photos/f11.jpg"
+ },
+ {
+  "date": "2026-11-19",
+  "time": "20:26",
+  "kind": "clean",
+  "caption": "Veg kitchen walls being cleaned",
+  "src": "photos/f12.jpg"
+ },
+ {
+  "date": "2026-11-23",
+  "time": "16:12",
+  "kind": "clean",
+  "caption": "Veg kitchen fire extinguishers cleaned",
+  "src": "photos/f13.jpg"
+ },
+ {
+  "date": "2026-11-26",
+  "time": "20:34",
+  "kind": "clean",
+  "caption": "Veg kitchen, cleaning done",
+  "src": "photos/f14.jpg"
+ },
+ {
+  "date": "2026-11-27",
+  "time": "01:11",
+  "kind": "clean",
+  "caption": "MCH counter, cleaned (night shift)",
+  "src": "photos/f15.jpg"
+ },
+ {
+  "date": "2026-11-27",
+  "time": "05:54",
+  "kind": "clean",
+  "caption": "2nd floor big dishwasher and area, cleaned",
+  "src": "photos/f16.jpg"
+ },
+ {
+  "date": "2026-11-27",
+  "time": "05:55",
+  "kind": "clean",
+  "caption": "1st floor big dishwasher and area, cleaned",
+  "src": "photos/f17.jpg"
+ },
+ {
+  "date": "2026-11-27",
+  "time": "05:56",
+  "kind": "clean",
+  "caption": "Receiving area, cleaned",
+  "src": "photos/f18.jpg"
+ },
+ {
+  "date": "2026-11-05",
+  "time": "08:38",
+  "kind": "obs",
+  "caption": "Raised by site team: receiving-area dustbin uncovered, water inside",
+  "src": "photos/f19.jpg"
+ },
+ {
+  "date": "2026-11-05",
+  "time": "08:56",
+  "kind": "fix",
+  "caption": "Fixed: receiving-area dustbin covered, 18 minutes later",
+  "src": "photos/f20.jpg"
+ },
+ {
+  "date": "2026-11-05",
+  "time": "13:27",
+  "kind": "obs",
+  "caption": "Raised by site team: behind the combi oven boiler line",
+  "src": "photos/f21.jpg"
+ },
+ {
+  "date": "2026-11-12",
+  "time": "08:06",
+  "kind": "obs",
+  "caption": "Raised by site team: 2nd floor small dishwasher store, food spillage",
+  "src": "photos/f22.jpg"
+ },
+ {
+  "date": "2026-11-19",
+  "time": "07:48",
+  "kind": "obs",
+  "caption": "Raised by site team: 1st floor big dishwasher room dustbin",
+  "src": "photos/f23.jpg"
+ },
+ {
+  "date": "2026-11-30",
+  "time": "13:55",
+  "kind": "obs",
+  "caption": "Raised by site team: non-veg kitchen prep area",
+  "src": "photos/f24.jpg"
+ }
+]

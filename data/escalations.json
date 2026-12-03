@@ -1,0 +1,212 @@
+[
+ {
+  "raised": "2026-11-02",
+  "by": "Site team",
+  "issue": "Drainage filter lines not cleaned in the bakery and the non-veg prep area",
+  "response": "Drain lines in both areas cleaned the same evening; photos posted in the group.",
+  "status": "closed",
+  "closed": "2026-11-02"
+ },
+ {
+  "raised": "2026-11-05",
+  "by": "Site team",
+  "issue": "Receiving-area dustbin left uncovered with water inside (pest risk); area opposite the garbage room not clean",
+  "response": "Dustbin emptied and covered within 20 minutes.",
+  "status": "closed",
+  "closed": "2026-11-05",
+  "photos": [
+   "photos/f19.jpg",
+   "photos/f20.jpg"
+  ]
+ },
+ {
+  "raised": "2026-11-05",
+  "by": "Site team",
+  "issue": "Veg kitchen: main floor not cleaned properly, food spillage along floor piping, grease behind the combi oven boiler line, spillage under storage racks, drain mesh dirty",
+  "response": "All five areas cleaned the same day. Root cause: supervisors signed off without checking hidden zones. RCA and CAPA shared on 5 Nov: mandatory supervisor walkthrough checklist with photo checks of hidden zones, and a deep-cleaning SOP refresher for utility staff.",
+  "status": "closed",
+  "closed": "2026-11-05",
+  "photos": [
+   "photos/f21.jpg"
+  ]
+ },
+ {
+  "raised": "2026-11-09",
+  "by": "Site team",
+  "issue": "1st floor area flagged for cleaning",
+  "response": "Cleared the same morning.",
+  "status": "closed",
+  "closed": "2026-11-09"
+ },
+ {
+  "raised": "2026-11-12",
+  "by": "Site team",
+  "issue": "2nd floor small dishwasher store: food spillage and plates not clean; 1st floor big dishwasher drainage",
+  "response": "Resolved by the InfinityBox site team.",
+  "status": "closed",
+  "photos": [
+   "photos/f22.jpg"
+  ]
+ },
+ {
+  "raised": "2026-11-13",
+  "by": "Site team",
+  "issue": "Veg kitchen drainage filter not cleaned",
+  "response": "Resolved by the InfinityBox site team.",
+  "status": "closed"
+ },
+ {
+  "raised": "2026-11-16",
+  "by": "Site team",
+  "issue": "Non-veg pot-wash area not kept in order",
+  "response": "Cleared the same afternoon.",
+  "status": "closed",
+  "closed": "2026-11-16"
+ },
+ {
+  "raised": "2026-11-17",
+  "by": "Site team",
+  "issue": "1st floor big dishwasher drainage not clean",
+  "response": "Cleaned within 20 minutes; photo posted.",
+  "status": "closed",
+  "closed": "2026-11-17"
+ },
+ {
+  "raised": "2026-11-17",
+  "by": "Ford / site team",
+  "issue": "Street Caf\u00e9 not staffed at the start of shift (morning of 17 Nov; second shift on 17, 18, 24 and 25 Nov)",
+  "response": "Staff sent or a replacement arranged each time; on 24 Nov the regular staff member was on leave and a replacement was arranged.",
+  "status": "monitoring",
+  "next": "Fixed Street Caf\u00e9 roster with a named backup for each shift"
+ },
+ {
+  "raised": "2026-11-19",
+  "by": "Site team",
+  "issue": "1st floor big dishwasher room: dustbin water and missing cover, conveyor side not clean; 2nd floor small dishwasher store: spillage in tray",
+  "response": "Cleared the same morning.",
+  "status": "closed",
+  "closed": "2026-11-19",
+  "photos": [
+   "photos/f23.jpg"
+  ]
+ },
+ {
+  "raised": "2026-11-19",
+  "by": "Site team",
+  "issue": "Poster behind the paper dispenser to be removed",
+  "response": "Resolved by the InfinityBox site team.",
+  "status": "closed"
+ },
+ {
+  "raised": "2026-11-20",
+  "by": "Site team",
+  "issue": "2nd floor big dishwasher room dustbin not cleaned",
+  "response": "Resolved by the InfinityBox site team.",
+  "status": "closed"
+ },
+ {
+  "raised": "2026-11-23",
+  "by": "Ford",
+  "issue": "Waste segregation discipline not followed (raised earlier too)",
+  "response": "Being checked jointly with the site team.",
+  "status": "open",
+  "next": "Joint check with the site team on who handles each waste stream"
+ },
+ {
+  "raised": "2026-11-26",
+  "by": "Site team",
+  "issue": "1st floor small dishwasher store room flagged",
+  "response": "Resolved by the InfinityBox site team.",
+  "status": "closed"
+ },
+ {
+  "raised": "2026-11-29",
+  "by": "Audit",
+  "issue": "Spoons coming out of the dishwasher with a food film (OBS-01)",
+  "response": "Spoons to be racked without nesting, wash parameters verified, 100% visual check; supervisor spot-checks of 20 spoons per cycle.",
+  "status": "open",
+  "next": "Close by 12 Dec"
+ },
+ {
+  "raised": "2026-11-29",
+  "by": "Audit",
+  "issue": "Baked-on food stains left on washed plates (OBS-02)",
+  "response": "Pre-rinse and soak strengthened, 100% visual check before stacking, stained items re-washed; two-stage pre-rinse workflow.",
+  "status": "open",
+  "next": "Close by 12 Dec"
+ },
+ {
+  "raised": "2026-11-29",
+  "by": "Audit",
+  "issue": "Dishwasher filters not cleaned regularly and wash-tank water left soiled (OBS-03)",
+  "response": "Filters cleaned every 2 hours and tank drained every shift, recorded in a maintenance log beside the machine.",
+  "status": "open",
+  "next": "Close by 12 Dec"
+ },
+ {
+  "raised": "2026-11-29",
+  "by": "Audit",
+  "issue": "Floor wiper left on top of the dishwasher (OBS-04)",
+  "response": "Tools stored only in wall holders; wall-mounted 5S tool racks to be installed.",
+  "status": "open",
+  "next": "Close by 12 Dec"
+ },
+ {
+  "raised": "2026-11-29",
+  "by": "Audit",
+  "issue": "Prilon Classic used on kitchen floors instead of the approved floor chemical (OBS-05)",
+  "response": "Switched to Ecolab Wash 'n Walk; staff training and a colour-coded chemical chart. Ecolab safe-chemical-handling refresher on 5 Dec.",
+  "status": "open",
+  "next": "Close by 12 Dec"
+ },
+ {
+  "raised": "2026-11-29",
+  "by": "Audit",
+  "issue": "Date-tag labels and adhesive left on food vessels (OBS-06)",
+  "response": "Peel, soak and scrape step added to pot wash; plastic scrapers at sinks.",
+  "status": "open",
+  "next": "Close by 12 Dec"
+ },
+ {
+  "raised": "2026-11-30",
+  "by": "Site team",
+  "issue": "Non-veg prep area not cleaned; food spillage under the combi oven",
+  "response": "Being cleaned and checked by the site team.",
+  "status": "open",
+  "photos": [
+   "photos/f24.jpg"
+  ],
+  "next": "Close and share photo confirmation"
+ },
+ {
+  "raised": "2026-11-17",
+  "by": "Compass HSEQ",
+  "issue": "Chemical concentration (PPM) not reached at the non-veg pot wash; solution to be replaced",
+  "response": "Solution checked and replaced; InfinityBox now runs its own PPM tests at pot wash.",
+  "status": "monitoring",
+  "next": "Daily PPM check at pot wash"
+ },
+ {
+  "raised": "2026-11-24",
+  "by": "Site team",
+  "issue": "Non-veg kitchen strip curtain to be cleaned, and an item to be removed",
+  "response": "Resolved by the InfinityBox site team.",
+  "status": "closed"
+ },
+ {
+  "raised": "2026-11-24",
+  "by": "Site team",
+  "issue": "1st floor dishwasher conveyor belt stopped",
+  "response": "Maintenance complaint raised at once; conveyor working again within 15 minutes.",
+  "status": "closed",
+  "closed": "2026-11-24"
+ },
+ {
+  "raised": "2026-11-27",
+  "by": "Ford",
+  "issue": "Spoons not washed properly",
+  "response": "Night-shift plates and spoons re-checked and the yellow plates on the 1st floor re-cleaned and checked the same afternoon. Root cause and fix are part of audit point OBS-01.",
+  "status": "open",
+  "next": "Close with OBS-01 by 12 Dec"
+ }
+]

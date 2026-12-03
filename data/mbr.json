@@ -1,0 +1,239 @@
+[
+ {
+  "month": "2026-11",
+  "title": "Monthly Business Review \u00b7 November 2026",
+  "prepared_by": "Vinay Parameshappa, Head of Operations",
+  "status": "issued",
+  "status_note": "",
+  "pdf": "mbr/2026-11/InfinityBox MBR Ford GTBC Nov 2026.pdf",
+  "slides": [
+   "mbr/2026-11/slide-01.jpg",
+   "mbr/2026-11/slide-02.jpg",
+   "mbr/2026-11/slide-03.jpg",
+   "mbr/2026-11/slide-04.jpg",
+   "mbr/2026-11/slide-05.jpg",
+   "mbr/2026-11/slide-06.jpg",
+   "mbr/2026-11/slide-07.jpg",
+   "mbr/2026-11/slide-08.jpg",
+   "mbr/2026-11/slide-09.jpg",
+   "mbr/2026-11/slide-10.jpg",
+   "mbr/2026-11/slide-11.jpg",
+   "mbr/2026-11/slide-12.jpg",
+   "mbr/2026-11/slide-13.jpg",
+   "mbr/2026-11/slide-14.jpg",
+   "mbr/2026-11/slide-15.jpg"
+  ],
+  "kpis": [
+   {
+    "kpi": "Hygiene compliance score",
+    "target": "98%",
+    "actual": "73%",
+    "status": "Under review",
+    "tone": "warn"
+   },
+   {
+    "kpi": "Daily checklist compliance",
+    "target": "100%",
+    "actual": "70%",
+    "status": "Needs improvement",
+    "tone": "warn"
+   },
+   {
+    "kpi": "Weekly audit score",
+    "target": "98%",
+    "actual": "73%",
+    "status": "Needs improvement",
+    "tone": "warn"
+   },
+   {
+    "kpi": "Manager sign-off rate",
+    "target": "100%",
+    "actual": "100%",
+    "status": "On track",
+    "tone": "ok"
+   },
+   {
+    "kpi": "Customer hygiene complaints",
+    "target": "0",
+    "actual": "12",
+    "status": "Needs improvement",
+    "tone": "warn"
+   },
+   {
+    "kpi": "Inventory reconciliation issues",
+    "target": "0",
+    "actual": "0",
+    "status": "Under review",
+    "tone": "neutral"
+   },
+   {
+    "kpi": "RCA and CAPA closure rate",
+    "target": "100%",
+    "actual": "100%",
+    "status": "On track",
+    "tone": "ok"
+   }
+  ],
+  "observations": [
+   [
+    "Dishwash hygiene",
+    "High-temperature wash cycles run reliably, but post-wash checks vary between shifts."
+   ],
+   [
+    "Unload checks",
+    "Unloaded ware is not always checked for residue or moisture before storage."
+   ],
+   [
+    "Filter and tank care",
+    "Filters and wash tanks clog mid-shift when scheduled cleaning slips."
+   ],
+   [
+    "Chemical use",
+    "Unapproved or badly labelled chemical containers on the floor."
+   ],
+   [
+    "5S",
+    "Secondary racks and staging areas get cluttered at peak service."
+   ],
+   [
+    "Veg kitchen",
+    "Corners and equipment edges need more routine attention than open prep surfaces."
+   ],
+   [
+    "Drainage",
+    "Slow drains cause water pooling during peak dishwashing and prep."
+   ]
+  ],
+  "manpower": [
+   [
+    "Shift supervisors",
+    3,
+    3
+   ],
+   [
+    "Dishwashing staff",
+    25,
+    25
+   ],
+   [
+    "Utility staff",
+    19,
+    14
+   ]
+  ],
+  "hygiene_review": [
+   [
+    "Used crockery receiving",
+    "Pre-washing and segregation need closer monitoring",
+    "Pre-wash procedure reinforced, supervisor monitoring",
+    "Implemented, monitoring"
+   ],
+   [
+    "Dishwashing area",
+    "Washing sequence and hygiene standards to be followed consistently",
+    "Daily shift checklist with supervisor checks",
+    "Implemented, monitoring"
+   ],
+   [
+    "Clean crockery storage",
+    "Store clean crockery hygienically to avoid re-contamination",
+    "Storage practice reinforced, regular area inspection",
+    "Implemented"
+   ],
+   [
+    "Chemical control",
+    "Usage, dilution and availability need continuous checks",
+    "Usage and dilution being monitored",
+    "Monitoring"
+   ],
+   [
+    "Personal hygiene and PPE",
+    "Grooming and PPE compliance need consistent checks",
+    "Grooming and PPE added to daily monitoring",
+    "Monitoring"
+   ]
+  ],
+  "checklists": [
+   [
+    "Used crockery receiving SOP",
+    "Daily",
+    "98%",
+    "73%"
+   ],
+   [
+    "Dishwashing SOP",
+    "Daily",
+    "98%",
+    "73%"
+   ],
+   [
+    "Shift opening quality checklist",
+    "Every shift",
+    "100%",
+    "100%"
+   ],
+   [
+    "Shift closing hygiene checklist",
+    "Every shift",
+    "100%",
+    "100%"
+   ],
+   [
+    "Weekly facility audit",
+    "Weekly",
+    "98%",
+    "73%"
+   ]
+  ],
+  "actions": [
+   [
+    "All cleaning equipment in place",
+    "Supervisor / unit manager",
+    "Ongoing",
+    "In progress"
+   ],
+   [
+    "Track every hygiene issue and escalation from 1 Dec",
+    "Head of Operations",
+    "Ongoing",
+    "In progress"
+   ],
+   [
+    "RCA and action plan for each escalation",
+    "Head of Ops / unit manager",
+    "Ongoing",
+    "In progress"
+   ],
+   [
+    "All checklists and weekly audit in use",
+    "Supervisor / ops / unit manager",
+    "Ongoing (trial till 12 Dec)",
+    "In progress"
+   ],
+   [
+    "Deep-cleaning calendar",
+    "Supervisor / ops / unit manager",
+    "From 1 Dec",
+    "In progress"
+   ]
+  ],
+  "priorities": [
+   [
+    "Close all open audit observations",
+    "Verify and close the six open dishwashing, utensil hygiene and housekeeping observations through daily floor audits and supervisor sign-off."
+   ],
+   [
+    "100% supervisor walkthroughs",
+    "No repeat issues in the veg kitchen: supervisors check hidden equipment zones, under-rack floors and drain traps every day."
+   ],
+   [
+    "Dishwash maintenance and quality gates",
+    "2-hourly filter cleaning log, tank water change every shift, correct spoon spacing, pre-rinse workflow and complete date-tag removal."
+   ],
+   [
+    "5S tool storage and chemical compliance",
+    "Wall-mounted tool holders in utility bays and documented staff training on Ecolab Wash 'n Walk."
+   ]
+  ]
+ }
+]

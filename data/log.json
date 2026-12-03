@@ -1,0 +1,98 @@
+[
+ {
+  "date": "2026-11-05",
+  "kind": "process",
+  "text": "Standard briefing points set for every shift: attendance, area-wise duties, grooming, PPE and pot-wash practice"
+ },
+ {
+  "date": "2026-11-06",
+  "kind": "visit",
+  "text": "Ford asset verification audit with the GAO team, including the dishwasher area"
+ },
+ {
+  "date": "2026-11-10",
+  "kind": "process",
+  "text": "Daily shift checklist started on trial"
+ },
+ {
+  "date": "2026-11-11",
+  "kind": "process",
+  "text": "Printed checklists in use for all three shifts (manual first, moving to a digital form later)"
+ },
+ {
+  "date": "2026-11-13",
+  "kind": "equipment",
+  "text": "Vacuum cleaner in use on all floors for dry areas"
+ },
+ {
+  "date": "2026-11-14",
+  "kind": "training",
+  "text": "Briefing session on the 303 audit points"
+ },
+ {
+  "date": "2026-11-16",
+  "kind": "visit",
+  "text": "Review meeting with the Ford GM on what has been put in place"
+ },
+ {
+  "date": "2026-11-17",
+  "kind": "training",
+  "text": "Night shift trained on colour coding and on chemical names and use"
+ },
+ {
+  "date": "2026-11-17",
+  "kind": "process",
+  "text": "InfinityBox to run its own chemical-concentration (PPM) tests at pot wash"
+ },
+ {
+  "date": "2026-11-20",
+  "kind": "visit",
+  "text": "GM walkthrough; deep cleaning of walls and floors the night before"
+ },
+ {
+  "date": "2026-11-21",
+  "kind": "training",
+  "text": "Training session for all team members, including the 3PV team, at the Highway Counter"
+ },
+ {
+  "date": "2026-11-24",
+  "kind": "visit",
+  "text": "303 audit"
+ },
+ {
+  "date": "2026-11-25",
+  "kind": "training",
+  "text": "Night shift briefing"
+ },
+ {
+  "date": "2026-11-26",
+  "kind": "process",
+  "text": "Chemical name labels for 16 chemicals and \"QC done / QC not done\" tags agreed, to be checked with Compass HSEQ before printing"
+ },
+ {
+  "date": "2026-11-26",
+  "kind": "visit",
+  "text": "Leadership visit"
+ },
+ {
+  "date": "2026-11-27",
+  "kind": "training",
+  "text": "Night shift briefing"
+ },
+ {
+  "date": "2026-11-28",
+  "kind": "process",
+  "text": "Deep cleaning across the kitchens"
+ },
+ {
+  "date": "2026-11-30",
+  "kind": "visit",
+  "text": "GM visit"
+ },
+ {
+  "date": "2026-11-30",
+  "kind": "training",
+  "text": "Ecolab refresher on safe chemical handling booked for 5 Dec, about 50 staff",
+  "planned": true
+ }
+]

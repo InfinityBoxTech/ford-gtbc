@@ -1,0 +1,286 @@
+[
+ {
+  "date": "2026-11-01",
+  "updates": 106,
+  "areas": [
+   "Bakery",
+   "Dishwash areas",
+   "Floors, steps & lifts",
+   "Garbage & receiving",
+   "Non-veg kitchen",
+   "Training & briefing",
+   "Veg kitchen"
+  ],
+  "observations": 0
+ },
+ {
+  "date": "2026-11-02",
+  "updates": 76,
+  "areas": [
+   "Bakery",
+   "Dishwash areas",
+   "Floors, steps & lifts",
+   "Garbage & receiving",
+   "Non-veg kitchen",
+   "Service counters",
+   "Staff areas",
+   "Training & briefing",
+   "Veg kitchen"
+  ],
+  "observations": 1
+ },
+ {
+  "date": "2026-11-03",
+  "updates": 43,
+  "areas": [
+   "Bakery",
+   "Dishwash areas",
+   "Floors, steps & lifts",
+   "Garbage & receiving",
+   "Non-veg kitchen",
+   "Training & briefing",
+   "Veg kitchen"
+  ],
+  "observations": 0
+ },
+ {
+  "date": "2026-11-04",
+  "updates": 56,
+  "areas": [
+   "Bakery",
+   "Dishwash areas",
+   "Floors, steps & lifts",
+   "Garbage & receiving",
+   "Non-veg kitchen",
+   "Training & briefing",
+   "Veg kitchen"
+  ],
+  "observations": 0
+ },
+ {
+  "date": "2026-11-05",
+  "updates": 65,
+  "areas": [
+   "Bakery",
+   "Dishwash areas",
+   "Floors, steps & lifts",
+   "Garbage & receiving",
+   "Non-veg kitchen",
+   "Service counters",
+   "Training & briefing",
+   "Veg kitchen"
+  ],
+  "observations": 2
+ },
+ {
+  "date": "2026-11-06",
+  "updates": 49,
+  "areas": [
+   "Bakery",
+   "Dishwash areas",
+   "Floors, steps & lifts",
+   "Non-veg kitchen",
+   "Service counters",
+   "Training & briefing",
+   "Veg kitchen"
+  ],
+  "observations": 0
+ },
+ {
+  "date": "2026-11-07",
+  "updates": 47,
+  "areas": [
+   "Bakery",
+   "Dishwash areas",
+   "Floors, steps & lifts",
+   "Garbage & receiving",
+   "Non-veg kitchen",
+   "Veg kitchen"
+  ],
+  "observations": 0
+ },
+ {
+  "date": "2026-11-08",
+  "updates": 0,
+  "areas": [],
+  "observations": 0
+ },
+ {
+  "date": "2026-11-09",
+  "updates": 4,
+  "areas": [],
+  "observations": 1
+ },
+ {
+  "date": "2026-11-10",
+  "updates": 2,
+  "areas": [],
+  "observations": 0
+ },
+ {
+  "date": "2026-11-11",
+  "updates": 0,
+  "areas": [],
+  "observations": 0
+ },
+ {
+  "date": "2026-11-12",
+  "updates": 6,
+  "areas": [],
+  "observations": 1
+ },
+ {
+  "date": "2026-11-13",
+  "updates": 23,
+  "areas": [
+   "Garbage & receiving",
+   "Service counters",
+   "Veg kitchen"
+  ],
+  "observations": 1
+ },
+ {
+  "date": "2026-11-14",
+  "updates": 0,
+  "areas": [],
+  "observations": 0
+ },
+ {
+  "date": "2026-11-15",
+  "updates": 0,
+  "areas": [],
+  "observations": 0
+ },
+ {
+  "date": "2026-11-16",
+  "updates": 10,
+  "areas": [
+   "Service counters",
+   "Veg kitchen"
+  ],
+  "observations": 1
+ },
+ {
+  "date": "2026-11-17",
+  "updates": 19,
+  "areas": [
+   "Bakery",
+   "Service counters",
+   "Training & briefing"
+  ],
+  "observations": 3
+ },
+ {
+  "date": "2026-11-18",
+  "updates": 5,
+  "areas": [
+   "Bakery"
+  ],
+  "observations": 0
+ },
+ {
+  "date": "2026-11-19",
+  "updates": 10,
+  "areas": [
+   "Bakery",
+   "Service counters",
+   "Veg kitchen"
+  ],
+  "observations": 2
+ },
+ {
+  "date": "2026-11-20",
+  "updates": 14,
+  "areas": [
+   "Floors, steps & lifts",
+   "Service counters",
+   "Staff areas"
+  ],
+  "observations": 1
+ },
+ {
+  "date": "2026-11-21",
+  "updates": 2,
+  "areas": [
+   "Floors, steps & lifts"
+  ],
+  "observations": 0
+ },
+ {
+  "date": "2026-11-22",
+  "updates": 3,
+  "areas": [
+   "Staff areas"
+  ],
+  "observations": 0
+ },
+ {
+  "date": "2026-11-23",
+  "updates": 9,
+  "areas": [
+   "Service counters",
+   "Veg kitchen"
+  ],
+  "observations": 1
+ },
+ {
+  "date": "2026-11-24",
+  "updates": 1,
+  "areas": [],
+  "observations": 2
+ },
+ {
+  "date": "2026-11-25",
+  "updates": 3,
+  "areas": [
+   "Garbage & receiving"
+  ],
+  "observations": 0
+ },
+ {
+  "date": "2026-11-26",
+  "updates": 25,
+  "areas": [
+   "Floors, steps & lifts",
+   "Garbage & receiving",
+   "Non-veg kitchen",
+   "Service counters",
+   "Veg kitchen"
+  ],
+  "observations": 1
+ },
+ {
+  "date": "2026-11-27",
+  "updates": 70,
+  "areas": [
+   "Bakery",
+   "Dishwash areas",
+   "Floors, steps & lifts",
+   "Garbage & receiving",
+   "Non-veg kitchen",
+   "Service counters",
+   "Veg kitchen"
+  ],
+  "observations": 1
+ },
+ {
+  "date": "2026-11-28",
+  "updates": 0,
+  "areas": [
+   "Deep cleaning"
+  ],
+  "observations": 0
+ },
+ {
+  "date": "2026-11-29",
+  "updates": 0,
+  "areas": [],
+  "observations": 6
+ },
+ {
+  "date": "2026-11-30",
+  "updates": 0,
+  "areas": [],
+  "observations": 1
+ }
+]
