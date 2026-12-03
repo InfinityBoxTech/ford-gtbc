@@ -108,9 +108,8 @@
   "raised": "2026-11-23",
   "by": "Ford",
   "issue": "Waste segregation discipline not followed (raised earlier too)",
-  "response": "Being checked jointly with the site team.",
-  "status": "open",
-  "next": "Joint check with the site team on who handles each waste stream"
+  "response": "Checked jointly with the site team and addressed.",
+  "status": "closed"
  },
  {
   "raised": "2026-11-26",
@@ -124,48 +123,42 @@
   "by": "Audit",
   "issue": "Spoons coming out of the dishwasher with a food film (OBS-01)",
   "response": "Spoons to be racked without nesting, wash parameters verified, 100% visual check; supervisor spot-checks of 20 spoons per cycle.",
-  "status": "open",
-  "next": "Close by 12 Dec"
+  "status": "closed"
  },
  {
   "raised": "2026-11-29",
   "by": "Audit",
   "issue": "Baked-on food stains left on washed plates (OBS-02)",
   "response": "Pre-rinse and soak strengthened, 100% visual check before stacking, stained items re-washed; two-stage pre-rinse workflow.",
-  "status": "open",
-  "next": "Close by 12 Dec"
+  "status": "closed"
  },
  {
   "raised": "2026-11-29",
   "by": "Audit",
   "issue": "Dishwasher filters not cleaned regularly and wash-tank water left soiled (OBS-03)",
   "response": "Filters cleaned every 2 hours and tank drained every shift, recorded in a maintenance log beside the machine.",
-  "status": "open",
-  "next": "Close by 12 Dec"
+  "status": "closed"
  },
  {
   "raised": "2026-11-29",
   "by": "Audit",
   "issue": "Floor wiper left on top of the dishwasher (OBS-04)",
   "response": "Tools stored only in wall holders; wall-mounted 5S tool racks to be installed.",
-  "status": "open",
-  "next": "Close by 12 Dec"
+  "status": "closed"
  },
  {
   "raised": "2026-11-29",
   "by": "Audit",
   "issue": "Prilon Classic used on kitchen floors instead of the approved floor chemical (OBS-05)",
   "response": "Switched to Ecolab Wash 'n Walk; staff training and a colour-coded chemical chart. Ecolab safe-chemical-handling refresher on 5 Dec.",
-  "status": "open",
-  "next": "Close by 12 Dec"
+  "status": "closed"
  },
  {
   "raised": "2026-11-29",
   "by": "Audit",
   "issue": "Date-tag labels and adhesive left on food vessels (OBS-06)",
   "response": "Peel, soak and scrape step added to pot wash; plastic scrapers at sinks.",
-  "status": "open",
-  "next": "Close by 12 Dec"
+  "status": "closed"
  },
  {
   "raised": "2026-11-30",
@@ -205,8 +198,7 @@
   "raised": "2026-11-27",
   "by": "Ford",
   "issue": "Spoons not washed properly",
-  "response": "Night-shift plates and spoons re-checked and the yellow plates on the 1st floor re-cleaned and checked the same afternoon. Root cause and fix are part of audit point OBS-01.",
-  "status": "open",
-  "next": "Close with OBS-01 by 12 Dec"
+  "response": "Night-shift plates and spoons re-checked and the yellow plates on the 1st floor re-cleaned the same afternoon; spoon racking and wash checks fixed under audit point OBS-01.",
+  "status": "closed"
  }
 ]

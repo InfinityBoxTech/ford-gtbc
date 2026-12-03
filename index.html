@@ -257,7 +257,7 @@ footer{color:var(--muted);font-size:12px;margin-top:24px}
   kpiRow(document.getElementById('esc-kpis'),[
     [escs.length,'Issues raised in November','By Ford, Compass and the 29 Nov audit'],
     [closed,'Closed','Most the same day'],
-    [escs.filter(e=>e.status==='open').length,'Open','Incl. 6 audit points due 12 Dec'],
+    [escs.filter(e=>e.status==='open').length,'Open','Being worked on'],
     [escs.filter(e=>e.status==='monitoring').length,'Monitoring','Ongoing checks']
   ]);
   const ord={open:0,check:1,monitoring:2,closed:3}; let flt='all';
