@@ -199,7 +199,7 @@ footer{color:var(--muted);font-size:12px;margin-top:24px}
   kpiRow(document.getElementById('kpis'),[
     [fmtN(upd),'Cleaning photo updates posted',`On ${dUpd} of ${daily.length} days`],
     [logs.filter(l=>l.kind==='training'&&!l.planned).length,'Training sessions and briefings logged','Plus the Ecolab refresher on 5 Dec'],
-    [escs.length,'Issues raised this month',`${closed} closed · ${escs.length-closed} open or monitoring`],
+    [escs.length,'Issues raised this month',closed===escs.length?'All closed':`${closed} closed · ${escs.length-closed} open or monitoring`],
     ['73%','Hygiene compliance (MBR)','Target 98% · see Monthly reviews']
   ]);
 
@@ -253,7 +253,7 @@ footer{color:var(--muted);font-size:12px;margin-top:24px}
 
   // ---- Escalations
   const ST={closed:'Closed',open:'Open',monitoring:'Monitoring',check:'Closure not recorded'};
-  const openN=escs.filter(e=>e.status!=='closed').length; document.getElementById('esc-cnt').textContent=openN;
+  const openN=escs.filter(e=>e.status!=='closed').length; const ec=document.getElementById('esc-cnt'); if(openN) ec.textContent=openN; else ec.remove();
   kpiRow(document.getElementById('esc-kpis'),[
     [escs.length,'Issues raised in November','By Ford, Compass and the 29 Nov audit'],
     [closed,'Closed','Most the same day'],
