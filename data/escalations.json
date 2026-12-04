@@ -75,9 +75,8 @@
   "raised": "2026-11-17",
   "by": "Ford / site team",
   "issue": "Street Caf\u00e9 not staffed at the start of shift (morning of 17 Nov; second shift on 17, 18, 24 and 25 Nov)",
-  "response": "Staff sent or a replacement arranged each time; on 24 Nov the regular staff member was on leave and a replacement was arranged.",
-  "status": "monitoring",
-  "next": "Fixed Street Caf\u00e9 roster with a named backup for each shift"
+  "response": "Staff sent or a replacement arranged the same day each time.",
+  "status": "closed"
  },
  {
   "raised": "2026-11-19",
@@ -164,20 +163,20 @@
   "raised": "2026-11-30",
   "by": "Site team",
   "issue": "Non-veg prep area not cleaned; food spillage under the combi oven",
-  "response": "Being cleaned and checked by the site team.",
-  "status": "open",
+  "response": "Non-veg kitchen cleaned by the night shift; photo posted at 1:12 am.",
+  "status": "closed",
   "photos": [
-   "photos/f24.jpg"
+   "photos/f24.jpg",
+   "photos/d01.jpg"
   ],
-  "next": "Close and share photo confirmation"
+  "closed": "2026-12-01"
  },
  {
   "raised": "2026-11-17",
   "by": "Compass HSEQ",
   "issue": "Chemical concentration (PPM) not reached at the non-veg pot wash; solution to be replaced",
-  "response": "Solution checked and replaced; InfinityBox now runs its own PPM tests at pot wash.",
-  "status": "monitoring",
-  "next": "Daily PPM check at pot wash"
+  "response": "Solution checked and replaced; InfinityBox has started its own PPM tests at pot wash.",
+  "status": "closed"
  },
  {
   "raised": "2026-11-24",
@@ -200,5 +199,27 @@
   "issue": "Spoons not washed properly",
   "response": "Night-shift plates and spoons re-checked and the yellow plates on the 1st floor re-cleaned the same afternoon; spoon racking and wash checks fixed under audit point OBS-01.",
   "status": "closed"
+ },
+ {
+  "raised": "2026-12-04",
+  "by": "Site team",
+  "issue": "1st floor big dishwasher: underside of the conveyor not cleaned properly",
+  "response": "Raised at 8:06 am.",
+  "status": "open",
+  "photos": [
+   "photos/d11.jpg"
+  ]
+ },
+ {
+  "raised": "2026-12-04",
+  "by": "Site team",
+  "issue": "Food spillage behind the steel cupboard near the MCH counter",
+  "response": "Cleaned and photo posted at 9:04 am, 54 minutes after it was raised.",
+  "status": "closed",
+  "closed": "2026-12-04",
+  "photos": [
+   "photos/d12.jpg",
+   "photos/d13.jpg"
+  ]
  }
 ]

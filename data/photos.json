@@ -166,5 +166,96 @@
   "kind": "obs",
   "caption": "Raised by site team: non-veg kitchen prep area",
   "src": "photos/f24.jpg"
+ },
+ {
+  "date": "2026-11-30",
+  "time": "01:12",
+  "kind": "fix",
+  "caption": "Non-veg kitchen cleaned by the night shift",
+  "src": "photos/d01.jpg"
+ },
+ {
+  "date": "2026-12-01",
+  "time": "00:50",
+  "kind": "clean",
+  "caption": "Ground floor vacuum cleaning",
+  "src": "photos/d02.jpg"
+ },
+ {
+  "date": "2026-12-01",
+  "time": "03:05",
+  "kind": "clean",
+  "caption": "1st floor big dishwasher and area, cleaned",
+  "src": "photos/d03.jpg"
+ },
+ {
+  "date": "2026-12-01",
+  "time": "06:30",
+  "kind": "clean",
+  "caption": "Veg kitchen, cleaning done",
+  "src": "photos/d04.jpg"
+ },
+ {
+  "date": "2026-12-01",
+  "time": "06:32",
+  "kind": "clean",
+  "caption": "Receiving area, cleaned",
+  "src": "photos/d05.jpg"
+ },
+ {
+  "date": "2026-12-02",
+  "time": "02:47",
+  "kind": "clean",
+  "caption": "2nd floor corridor and counters, cleaned",
+  "src": "photos/d06.jpg"
+ },
+ {
+  "date": "2026-12-03",
+  "time": "04:59",
+  "kind": "clean",
+  "caption": "Staircase cleaning done",
+  "src": "photos/d07.jpg"
+ },
+ {
+  "date": "2026-12-03",
+  "time": "06:19",
+  "kind": "clean",
+  "caption": "Veg kitchen, cleaning done",
+  "src": "photos/d08.jpg"
+ },
+ {
+  "date": "2026-12-04",
+  "time": "09:14",
+  "kind": "clean",
+  "caption": "Morning OAT cleaning",
+  "src": "photos/d09.jpg"
+ },
+ {
+  "date": "2026-12-04",
+  "time": "10:11",
+  "kind": "clean",
+  "caption": "Show rack cleaning",
+  "src": "photos/d10.jpg"
+ },
+ {
+  "date": "2026-12-04",
+  "time": "08:06",
+  "kind": "obs",
+  "caption": "Raised by site team: 1st floor big dishwasher conveyor underside",
+  "src": "photos/d11.jpg"
+ },
+ {
+  "date": "2026-12-04",
+  "time": "08:10",
+  "kind": "obs",
+  "caption": "Raised by site team: spillage behind steel cupboard near MCH counter",
+  "src": "photos/d12.jpg"
+ },
+ {
+  "date": "2026-12-04",
+  "time": "09:04",
+  "kind": "fix",
+  "caption": "Fixed: area behind the cupboard cleaned",
+  "src": "photos/d13.jpg"
  }
 ]
