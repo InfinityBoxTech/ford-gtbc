@@ -94,5 +94,25 @@
   "kind": "training",
   "text": "Ecolab refresher on safe chemical handling booked for 5 Dec, about 50 staff",
   "planned": true
+ },
+ {
+  "date": "2026-12-01",
+  "kind": "visit",
+  "text": "Client walkthrough"
+ },
+ {
+  "date": "2026-12-03",
+  "kind": "visit",
+  "text": "303 audit review meeting"
+ },
+ {
+  "date": "2026-12-03",
+  "kind": "process",
+  "text": "Daily checks added: dishwasher tops kept clear of cleaning tools, staircase cleaning posted every night, garbage area checked for metal parts"
+ },
+ {
+  "date": "2026-12-04",
+  "kind": "process",
+  "text": "Morning OAT cleaning started and posted in the site group"
  }
 ]

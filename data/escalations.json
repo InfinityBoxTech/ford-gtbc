@@ -163,11 +163,13 @@
   "raised": "2026-11-30",
   "by": "Site team",
   "issue": "Non-veg prep area not cleaned; food spillage under the combi oven",
-  "response": "Resolved by the InfinityBox site team.",
+  "response": "Non-veg kitchen cleaned by the night shift; photo posted at 1:12 am.",
   "status": "closed",
   "photos": [
-   "photos/f24.jpg"
-  ]
+   "photos/f24.jpg",
+   "photos/d01.jpg"
+  ],
+  "closed": "2026-12-01"
  },
  {
   "raised": "2026-11-17",
@@ -197,5 +199,27 @@
   "issue": "Spoons not washed properly",
   "response": "Night-shift plates and spoons re-checked and the yellow plates on the 1st floor re-cleaned the same afternoon; spoon racking and wash checks fixed under audit point OBS-01.",
   "status": "closed"
+ },
+ {
+  "raised": "2026-12-04",
+  "by": "Site team",
+  "issue": "1st floor big dishwasher: underside of the conveyor not cleaned properly",
+  "response": "Raised at 8:06 am.",
+  "status": "open",
+  "photos": [
+   "photos/d11.jpg"
+  ]
+ },
+ {
+  "raised": "2026-12-04",
+  "by": "Site team",
+  "issue": "Food spillage behind the steel cupboard near the MCH counter",
+  "response": "Cleaned and photo posted at 9:04 am, 54 minutes after it was raised.",
+  "status": "closed",
+  "closed": "2026-12-04",
+  "photos": [
+   "photos/d12.jpg",
+   "photos/d13.jpg"
+  ]
  }
 ]
