@@ -257,5 +257,26 @@
   "kind": "fix",
   "caption": "Fixed: area behind the cupboard cleaned",
   "src": "photos/d13.jpg"
+ },
+ {
+  "date": "2026-12-04",
+  "time": "08:58",
+  "kind": "fix",
+  "caption": "Cleaning under way: conveyor underside panels opened",
+  "src": "photos/261204_0858.jpg"
+ },
+ {
+  "date": "2026-12-04",
+  "time": "04:11",
+  "kind": "clean",
+  "caption": "1st floor big dishwasher area, cleaning done",
+  "src": "photos/261204_0411.jpg"
+ },
+ {
+  "date": "2026-12-04",
+  "time": "07:12",
+  "kind": "clean",
+  "caption": "Garbage area, cleaning done",
+  "src": "photos/261204_0712.jpg"
  }
 ]

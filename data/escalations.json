@@ -74,7 +74,7 @@
  {
   "raised": "2026-11-17",
   "by": "Ford / site team",
-  "issue": "Street Caf\u00e9 not staffed at the start of shift (morning of 17 Nov; second shift on 17, 18, 24 and 25 Nov)",
+  "issue": "Street Café not staffed at the start of shift (morning of 17 Nov; second shift on 17, 18, 24 and 25 Nov)",
   "response": "Staff sent or a replacement arranged the same day each time.",
   "status": "closed"
  },
@@ -204,11 +204,13 @@
   "raised": "2026-12-04",
   "by": "Site team",
   "issue": "1st floor big dishwasher: underside of the conveyor not cleaned properly",
-  "response": "Raised at 8:06 am.",
-  "status": "open",
+  "response": "Raised at 8:06 am. Cleaning of the conveyor underside started; photo posted at 8:58 am, 52 minutes after it was raised. The night shift posted the 1st floor big dishwasher and area cleaning at 4:11 am on 5 Dec.",
+  "status": "monitoring",
   "photos": [
-   "photos/d11.jpg"
-  ]
+   "photos/d11.jpg",
+   "photos/261204_0858.jpg"
+  ],
+  "next": "Closure photo of the conveyor underside to be posted."
  },
  {
   "raised": "2026-12-04",

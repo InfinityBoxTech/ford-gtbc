@@ -333,12 +333,23 @@
  },
  {
   "date": "2026-12-04",
-  "updates": 17,
+  "updates": 85,
   "areas": [
    "Service counters",
    "Staff areas",
-   "Floors, steps & lifts"
+   "Floors, steps & lifts",
+   "Dishwash areas",
+   "Veg kitchen",
+   "Non-veg kitchen",
+   "Bakery",
+   "Garbage & receiving"
   ],
   "observations": 2
+ },
+ {
+  "date": "2026-12-05",
+  "updates": 0,
+  "areas": [],
+  "observations": 0
  }
 ]
