@@ -348,6 +348,17 @@
  },
  {
   "date": "2026-12-05",
+  "updates": 14,
+  "areas": [
+   "Floors, steps & lifts",
+   "Veg kitchen",
+   "Garbage & receiving",
+   "Training & briefing"
+  ],
+  "observations": 0
+ },
+ {
+  "date": "2026-12-06",
   "updates": 0,
   "areas": [],
   "observations": 0
