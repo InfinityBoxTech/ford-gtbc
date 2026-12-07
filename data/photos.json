@@ -299,5 +299,33 @@
   "kind": "clean",
   "caption": "Garbage room floor cleaning",
   "src": "photos/261205_1524.jpg"
+ },
+ {
+  "date": "2026-12-06",
+  "time": "02:22",
+  "kind": "clean",
+  "caption": "2nd floor counters, cleaning done",
+  "src": "photos/261206_0222.jpg"
+ },
+ {
+  "date": "2026-12-06",
+  "time": "04:53",
+  "kind": "clean",
+  "caption": "Non-veg kitchen, cleaning done",
+  "src": "photos/261206_0453.jpg"
+ },
+ {
+  "date": "2026-12-06",
+  "time": "06:10",
+  "kind": "clean",
+  "caption": "Veg kitchen, cleaning done",
+  "src": "photos/261206_0610.jpg"
+ },
+ {
+  "date": "2026-12-06",
+  "time": "07:13",
+  "kind": "clean",
+  "caption": "Garbage area, cleaning done",
+  "src": "photos/261206_0713.jpg"
  }
 ]
