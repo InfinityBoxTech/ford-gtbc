@@ -355,5 +355,47 @@
   "kind": "clean",
   "caption": "Locker rooms, cleaning done",
   "src": "photos/261207_0618.jpg"
+ },
+ {
+  "date": "2026-12-08",
+  "time": "13:32",
+  "kind": "obs",
+  "caption": "Raised by site team: food spillage in the 2nd floor dishwasher storage room",
+  "src": "photos/261208_1332.jpg"
+ },
+ {
+  "date": "2026-12-08",
+  "time": "13:48",
+  "kind": "fix",
+  "caption": "Fixed: 2nd floor dishwasher storage room floor cleaned",
+  "src": "photos/261208_1348.jpg"
+ },
+ {
+  "date": "2026-12-08",
+  "time": "15:57",
+  "kind": "clean",
+  "caption": "Garbage and receiving area, cleaning done",
+  "src": "photos/261208_1557.jpg"
+ },
+ {
+  "date": "2026-12-08",
+  "time": "03:40",
+  "kind": "clean",
+  "caption": "Bakery, cleaning done",
+  "src": "photos/261208_0340.jpg"
+ },
+ {
+  "date": "2026-12-08",
+  "time": "05:37",
+  "kind": "clean",
+  "caption": "2nd floor corridor, lift area and counters, cleaning done",
+  "src": "photos/261208_0537.jpg"
+ },
+ {
+  "date": "2026-12-08",
+  "time": "05:56",
+  "kind": "clean",
+  "caption": "1st floor big dishwasher and area, cleaning done",
+  "src": "photos/261208_0556.jpg"
  }
 ]

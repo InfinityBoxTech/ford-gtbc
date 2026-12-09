@@ -223,5 +223,17 @@
    "photos/d12.jpg",
    "photos/d13.jpg"
   ]
+ },
+ {
+  "raised": "2026-12-08",
+  "by": "Site team",
+  "issue": "Food spillage in the 2nd floor dishwasher storage room",
+  "response": "Cleaned and photo posted at 1:48 pm, 16 minutes after it was raised.",
+  "status": "closed",
+  "closed": "2026-12-08",
+  "photos": [
+   "photos/261208_1332.jpg",
+   "photos/261208_1348.jpg"
+  ]
  }
 ]
