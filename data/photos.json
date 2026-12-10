@@ -397,5 +397,33 @@
   "kind": "clean",
   "caption": "1st floor big dishwasher and area, cleaning done",
   "src": "photos/261208_0556.jpg"
+ },
+ {
+  "date": "2026-12-09",
+  "time": "05:57",
+  "kind": "clean",
+  "caption": "2nd floor big dishwasher area, cleaning done",
+  "src": "photos/261209_0557.jpg"
+ },
+ {
+  "date": "2026-12-09",
+  "time": "06:08",
+  "kind": "clean",
+  "caption": "Bakery, cleaning done",
+  "src": "photos/261209_0608.jpg"
+ },
+ {
+  "date": "2026-12-09",
+  "time": "06:11",
+  "kind": "clean",
+  "caption": "Ground floor corridor and lift area, cleaning done",
+  "src": "photos/261209_0611.jpg"
+ },
+ {
+  "date": "2026-12-09",
+  "time": "06:14",
+  "kind": "clean",
+  "caption": "Veg kitchen, cleaning done",
+  "src": "photos/261209_0614.jpg"
  }
 ]
