@@ -235,5 +235,47 @@
    "photos/261208_1332.jpg",
    "photos/261208_1348.jpg"
   ]
+ },
+ {
+  "raised": "2026-12-10",
+  "by": "Site team",
+  "issue": "Food spillage in the ground floor bakery kitchen area",
+  "response": "Raised at 8:57 am.",
+  "status": "open",
+  "photos": [
+   "photos/261210_0857.jpg"
+  ]
+ },
+ {
+  "raised": "2026-12-10",
+  "by": "Site team",
+  "issue": "2nd floor big dishwasher: conveyor side not clean",
+  "response": "Cleaned and photo posted at 11:56 am, 1 hour 20 minutes after it was raised.",
+  "status": "closed",
+  "closed": "2026-12-10",
+  "photos": [
+   "photos/261210_1036.jpg",
+   "photos/261210_1156.jpg"
+  ]
+ },
+ {
+  "raised": "2026-12-10",
+  "by": "Site team",
+  "issue": "Food spillage in the 2nd floor small dishwasher storage room",
+  "response": "Raised at 1:56 pm.",
+  "status": "open",
+  "photos": [
+   "photos/261210_1356.jpg"
+  ]
+ },
+ {
+  "raised": "2026-12-11",
+  "by": "Site team",
+  "issue": "1st floor big dishwasher: conveyor not cleaned properly",
+  "response": "Raised at 7:30 am.",
+  "status": "open",
+  "photos": [
+   "photos/261211_0730.jpg"
+  ]
  }
 ]
