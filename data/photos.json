@@ -488,5 +488,40 @@
   "kind": "obs",
   "caption": "Raised by site team: 1st floor big dishwasher conveyor not cleaned properly",
   "src": "photos/261211_0730.jpg"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "02:50",
+  "kind": "clean",
+  "caption": "1st floor big dishwasher conveyor and area, night shift cleaning done",
+  "src": "photos/261212_0250.jpg"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "06:09",
+  "kind": "clean",
+  "caption": "Ground floor corridor, locker rooms and lift area, cleaning done",
+  "src": "photos/261212_0609.jpg"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "06:11",
+  "kind": "clean",
+  "caption": "2nd floor small dishwash area, cleaning done",
+  "src": "photos/261212_0611.jpg"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "06:12",
+  "kind": "clean",
+  "caption": "Veg kitchen, cleaning done",
+  "src": "photos/261212_0612.jpg"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "06:14",
+  "kind": "clean",
+  "caption": "Garbage area, cleaning done",
+  "src": "photos/261212_0614.jpg"
  }
 ]

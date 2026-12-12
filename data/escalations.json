@@ -272,10 +272,12 @@
   "raised": "2026-12-11",
   "by": "Site team",
   "issue": "1st floor big dishwasher: conveyor not cleaned properly",
-  "response": "Raised at 7:30 am.",
-  "status": "open",
+  "response": "Raised at 7:30 am. The night shift posted the 1st floor big dishwasher conveyor and area cleaning at 2:50 am on 12 Dec.",
+  "status": "monitoring",
   "photos": [
-   "photos/261211_0730.jpg"
-  ]
+   "photos/261211_0730.jpg",
+   "photos/261212_0250.jpg"
+  ],
+  "next": "Closure photo of the conveyor edge flagged by the site team to be posted."
  }
 ]

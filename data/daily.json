@@ -428,8 +428,21 @@
  },
  {
   "date": "2026-12-11",
+  "updates": 38,
+  "areas": [
+   "Dishwash areas",
+   "Veg kitchen",
+   "Floors, steps & lifts",
+   "Service counters",
+   "Staff areas",
+   "Garbage & receiving"
+  ],
+  "observations": 1
+ },
+ {
+  "date": "2026-12-12",
   "updates": 0,
   "areas": [],
-  "observations": 1
+  "observations": 0
  }
 ]
