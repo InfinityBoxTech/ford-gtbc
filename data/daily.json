@@ -447,8 +447,20 @@
  },
  {
   "date": "2026-12-13",
+  "updates": 23,
+  "areas": [
+   "Staff areas",
+   "Floors, steps & lifts",
+   "Veg kitchen",
+   "Garbage & receiving",
+   "Bakery"
+  ],
+  "observations": 0
+ },
+ {
+  "date": "2026-12-14",
   "updates": 0,
   "areas": [],
-  "observations": 0
+  "observations": 1
  }
 ]

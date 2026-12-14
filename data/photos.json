@@ -523,5 +523,40 @@
   "kind": "clean",
   "caption": "Garbage area, cleaning done",
   "src": "photos/261212_0614.jpg"
+ },
+ {
+  "date": "2026-12-13",
+  "time": "17:21",
+  "kind": "clean",
+  "caption": "Staff area show rack glass, shutdown deep cleaning",
+  "src": "photos/261213_1721.jpg"
+ },
+ {
+  "date": "2026-12-13",
+  "time": "17:49",
+  "kind": "clean",
+  "caption": "Dishes and large vessels moved out of the veg kitchen for deep cleaning",
+  "src": "photos/261213_1749.jpg"
+ },
+ {
+  "date": "2026-12-13",
+  "time": "18:52",
+  "kind": "clean",
+  "caption": "Bakery area, shutdown deep cleaning",
+  "src": "photos/261213_1852.jpg"
+ },
+ {
+  "date": "2026-12-13",
+  "time": "18:55",
+  "kind": "clean",
+  "caption": "Floor scrubber and vacuum machine cleaning",
+  "src": "photos/261213_1855.jpg"
+ },
+ {
+  "date": "2026-12-14",
+  "time": "07:31",
+  "kind": "obs",
+  "caption": "Raised by site team: 2nd floor big dishwasher, underside of the conveyor not cleaned properly",
+  "src": "photos/261214_0731.jpg"
  }
 ]
