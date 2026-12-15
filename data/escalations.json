@@ -284,10 +284,23 @@
   "raised": "2026-12-14",
   "by": "Site team",
   "issue": "2nd floor big dishwasher: underside of the conveyor not cleaned properly",
-  "response": "Raised at 7:31 am.",
-  "status": "open",
+  "response": "Cleaned and photo posted at 8:43 am, 1 hour 12 minutes after it was raised.",
+  "status": "closed",
   "photos": [
-   "photos/261214_0731.jpg"
+   "photos/261214_0731.jpg",
+   "photos/261214_0843.jpg"
+  ],
+  "closed": "2026-12-14"
+ },
+ {
+  "raised": "2026-12-14",
+  "by": "Site team",
+  "issue": "Dustbin covers missing at the 2nd floor small dishwasher entrance",
+  "response": "Raised at 9:28 am.",
+  "status": "open",
+  "next": "Covers to be fitted once new stock arrives.",
+  "photos": [
+   "photos/261214_0928.jpg"
   ]
  }
 ]

@@ -558,5 +558,47 @@
   "kind": "obs",
   "caption": "Raised by site team: 2nd floor big dishwasher, underside of the conveyor not cleaned properly",
   "src": "photos/261214_0731.jpg"
+ },
+ {
+  "date": "2026-12-14",
+  "time": "08:43",
+  "kind": "fix",
+  "caption": "Fixed: 2nd floor big dishwasher, underside of the conveyor cleaned",
+  "src": "photos/261214_0843.jpg"
+ },
+ {
+  "date": "2026-12-14",
+  "time": "09:28",
+  "kind": "obs",
+  "caption": "Raised by site team: dustbin covers missing at the 2nd floor small dishwasher entrance",
+  "src": "photos/261214_0928.jpg"
+ },
+ {
+  "date": "2026-12-14",
+  "time": "04:24",
+  "kind": "clean",
+  "caption": "Dustbins, night shift cleaning done",
+  "src": "photos/261215_0424.jpg"
+ },
+ {
+  "date": "2026-12-14",
+  "time": "04:29",
+  "kind": "clean",
+  "caption": "2nd floor counters, cleaning done",
+  "src": "photos/261215_0429.jpg"
+ },
+ {
+  "date": "2026-12-14",
+  "time": "06:52",
+  "kind": "clean",
+  "caption": "2nd floor big dishwash machine and area, cleaning done",
+  "src": "photos/261215_0652.jpg"
+ },
+ {
+  "date": "2026-12-14",
+  "time": "06:56",
+  "kind": "clean",
+  "caption": "Ground floor corridor and lift area, cleaning done",
+  "src": "photos/261215_0656.jpg"
  }
 ]
