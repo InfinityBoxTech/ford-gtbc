@@ -478,6 +478,17 @@
  },
  {
   "date": "2026-12-16",
+  "updates": 27,
+  "areas": [
+   "Service counters",
+   "Dishwash areas",
+   "Floors, steps & lifts",
+   "Garbage & receiving"
+  ],
+  "observations": 0
+ },
+ {
+  "date": "2026-12-17",
   "updates": 0,
   "areas": [],
   "observations": 0
