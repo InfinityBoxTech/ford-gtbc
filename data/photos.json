@@ -649,5 +649,124 @@
   "kind": "clean",
   "caption": "Garbage area, cleaning done",
   "src": "photos/261217_0708.jpg"
+ },
+ {
+  "date": "2026-12-17",
+  "time": "11:14",
+  "kind": "clean",
+  "caption": "OAT kitchen area, floor cleaning done",
+  "src": "photos/261217_1114.jpg"
+ },
+ {
+  "date": "2026-12-17",
+  "time": "05:00",
+  "kind": "clean",
+  "caption": "2nd floor big dishwash machine and area, cleaning done",
+  "src": "photos/261218_0500.jpg"
+ },
+ {
+  "date": "2026-12-17",
+  "time": "05:17",
+  "kind": "clean",
+  "caption": "2nd floor corridor, lift area and counters, cleaning done",
+  "src": "photos/261218_0517.jpg"
+ },
+ {
+  "date": "2026-12-17",
+  "time": "06:54",
+  "kind": "clean",
+  "caption": "Garbage area, cleaning done",
+  "src": "photos/261218_0654.jpg"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "10:31",
+  "kind": "clean",
+  "caption": "Ground floor locker room, cleaning done",
+  "src": "photos/261218_1031.jpg"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "04:47",
+  "kind": "clean",
+  "caption": "2nd floor big dishwash machine and area, cleaning done",
+  "src": "photos/261219_0447.jpg"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "04:48",
+  "kind": "clean",
+  "caption": "2nd floor small dishwash machine and area, cleaning done",
+  "src": "photos/261219_0448.jpg"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "05:31",
+  "kind": "clean",
+  "caption": "Staircase, cleaning done",
+  "src": "photos/261219_0531.jpg"
+ },
+ {
+  "date": "2026-12-19",
+  "time": "14:23",
+  "kind": "clean",
+  "caption": "2nd floor big dishwash machine panels, cleaning in progress",
+  "src": "photos/261219_1423.jpg"
+ },
+ {
+  "date": "2026-12-19",
+  "time": "15:44",
+  "kind": "clean",
+  "caption": "2nd floor small dishwash area tables, cleaning in progress",
+  "src": "photos/261219_1544.jpg"
+ },
+ {
+  "date": "2026-12-21",
+  "time": "02:48",
+  "kind": "clean",
+  "caption": "1st floor big dishwash machine and area, cleaning done",
+  "src": "photos/261222_0248.jpg"
+ },
+ {
+  "date": "2026-12-21",
+  "time": "05:58",
+  "kind": "clean",
+  "caption": "Ground floor corridor and lift area, cleaning done",
+  "src": "photos/261222_0558.jpg"
+ },
+ {
+  "date": "2026-12-21",
+  "time": "06:08",
+  "kind": "clean",
+  "caption": "Garbage area, cleaning done",
+  "src": "photos/261222_0608.jpg"
+ },
+ {
+  "date": "2026-12-21",
+  "time": "06:12",
+  "kind": "clean",
+  "caption": "Steel pans after deep cleaning",
+  "src": "photos/261222_0612.jpg"
+ },
+ {
+  "date": "2026-12-23",
+  "time": "07:30",
+  "kind": "obs",
+  "caption": "Raised by site team: 1st floor big dishwasher, debris under the conveyor",
+  "src": "photos/261223_0730.jpg"
+ },
+ {
+  "date": "2026-12-23",
+  "time": "07:30",
+  "kind": "obs",
+  "caption": "Raised by site team: 1st floor big dishwasher, conveyor underside area marked",
+  "src": "photos/261223_0730b.jpg"
+ },
+ {
+  "date": "2026-12-23",
+  "time": "08:51",
+  "kind": "fix",
+  "caption": "Fixed: 1st floor big dishwasher, underside of the conveyor cleaned",
+  "src": "photos/261223_0851.jpg"
  }
 ]

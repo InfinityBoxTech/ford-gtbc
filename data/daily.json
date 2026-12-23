@@ -489,8 +489,63 @@
  },
  {
   "date": "2026-12-17",
+  "updates": 30,
+  "areas": [
+   "Service counters",
+   "Dishwash areas",
+   "Floors, steps & lifts",
+   "Garbage & receiving"
+  ],
+  "observations": 0
+ },
+ {
+  "date": "2026-12-18",
+  "updates": 46,
+  "areas": [
+   "Service counters",
+   "Staff areas",
+   "Floors, steps & lifts",
+   "Dishwash areas"
+  ],
+  "observations": 0
+ },
+ {
+  "date": "2026-12-19",
+  "updates": 14,
+  "areas": [
+   "Dishwash areas"
+  ],
+  "observations": 0
+ },
+ {
+  "date": "2026-12-20",
   "updates": 0,
   "areas": [],
   "observations": 0
+ },
+ {
+  "date": "2026-12-21",
+  "updates": 42,
+  "areas": [
+   "Dishwash areas",
+   "Floors, steps & lifts",
+   "Service counters",
+   "Garbage & receiving"
+  ],
+  "observations": 0
+ },
+ {
+  "date": "2026-12-22",
+  "updates": 1,
+  "areas": [],
+  "observations": 0
+ },
+ {
+  "date": "2026-12-23",
+  "updates": 3,
+  "areas": [
+   "Dishwash areas"
+  ],
+  "observations": 1
  }
 ]

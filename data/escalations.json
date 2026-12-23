@@ -302,5 +302,18 @@
   "photos": [
    "photos/261214_0928.jpg"
   ]
+ },
+ {
+  "raised": "2026-12-23",
+  "by": "Site team",
+  "issue": "1st floor big dishwasher: underside of the conveyor not cleaned",
+  "response": "Cleaned and photo posted at 8:51 am, 1 hour 21 minutes after it was raised.",
+  "status": "closed",
+  "photos": [
+   "photos/261223_0730.jpg",
+   "photos/261223_0730b.jpg",
+   "photos/261223_0851.jpg"
+  ],
+  "closed": "2026-12-23"
  }
 ]
